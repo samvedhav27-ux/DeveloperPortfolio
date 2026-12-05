@@ -39,7 +39,10 @@ Through this project, I aim to demonstrate my understanding of developer tools, 
 
 ## Author
 
-**Samvedha V.**
+Samvedha V.
+Piyush Yadav
+Anurag
+Tanishka Jangra
 
 B.Sc. (Hons.) Data Science  
 K.R. Mangalam University
